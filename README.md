@@ -1,1 +1,1 @@
-# sanal
+# smart inventory
